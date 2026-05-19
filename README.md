@@ -2,7 +2,7 @@
 title: Research Agent
 emoji: 🔍
 colorFrom: purple
-colorTo: teal
+colorTo: blue
 sdk: streamlit
 sdk_version: 1.45.0
 app_file: app.py
